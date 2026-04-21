@@ -1,3 +1,6 @@
 git init  
 git add your_code.cpp  
 git commit -m "Add initial temperature reading collection code with input prompts."
+# After some development...
+git add your_code.cpp  
+git commit -m "Implement check for large temperature difference (>50 degrees)."
