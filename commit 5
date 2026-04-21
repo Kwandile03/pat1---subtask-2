@@ -10,3 +10,6 @@ git commit -m "Add error handling for invalid temperature input (e.g., non-numer
 # After refactoring...
 git add your_code.cpp  
 git commit -m "Refactor code for clarity and add descriptive comments.
+# After completing the logic...
+git add your_code.cpp  
+git commit -m "Finish implementing temperature difference check and related actions."
